@@ -33,7 +33,8 @@ These will make a `xlut.ext` directory inside which there will be a binary named
 If you want to install this binary and clean (On Linux systems) then run these commands:
 
 ```bash
-sudo mv xlut.ext/xlut.ext /usr/local/bin
+sudo mv xlut.ext /usr/local/bin
+cd ..
 rm -rf xlut.ext
 ```
 
